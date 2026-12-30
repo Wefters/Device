@@ -1,10 +1,14 @@
 {
   "name": "device",
+  "manifestVersion": 6,
+  "wefter": ">=1.1 <2",
+  "platforms": ["android", "ios"],
   "permissions": {
     "android": [],
     "ios": {}
   },
   "methods": ["getInfo", "getId", "getBatteryInfo", "getLanguageCode"],
+  "backgroundMethods": ["getInfo", "getId", "getBatteryInfo", "getLanguageCode"],
   "hooks": [],
   "events": ["device:chargingChanged"]
 }
